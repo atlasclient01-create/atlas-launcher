@@ -19,7 +19,7 @@
 <main class="wrap">
   <div class="legal">
     <h1>Privacy policy</h1>
-    <p>Last updated December 23, 2026. This covers Atlas Launcher 2.0.0 and this website.</p>
+    <p>Last updated December 23, 2026. This covers Atlas Launcher 2.0.1 and this website.</p>
     <p><strong>In short: nothing is sent to the developer. The launcher only contacts the services it needs to download the game and your mods.</strong></p>
 
     <h2>What the launcher reads and saves</h2>
@@ -33,7 +33,7 @@
 
     <h2>What it does not do</h2>
     <ul>
-      <li>It does not ask for, read or store your Microsoft or Minecraft login.</li>
+      <li>It never asks for or sees your Microsoft password.</li>
       <li>It has no analytics, ads, tracking or crash reporting.</li>
       <li>It does not send your data to the developer. There is no Atlas server.</li>
     </ul>
@@ -41,22 +41,22 @@
     <h2>Other services</h2>
     <p>The launcher contacts these services. Like any website you visit, they can see your IP address, and they handle it under their own privacy policies.</p>
     <ul>
-      <li><strong>Mojang and Microsoft:</strong> game files, Java, and a player's skin when you copy it by name.</li>
+      <li><strong>Mojang and Microsoft, including Xbox:</strong> game files, Java, a player's skin when you copy it by name, and sign-in if you use it.</li>
       <li><strong>Fabric and Quilt:</strong> mod loaders.</li>
       <li><strong>Modrinth:</strong> searches, mods, packs and updates. To check for updates, it sends fingerprints of your mod files, not the files themselves. Some modpacks also download files from GitHub or GitLab.</li>
     </ul>
-    <p>Play opens the official Minecraft Launcher, which signs you in and starts the game.</p>
+    <p>If you are not signed in to Atlas Launcher, Play opens the official Minecraft Launcher, which signs you in and starts the game.</p>
     <p>This website is hosted on GitHub Pages. GitHub may log visitor information such as IP addresses under its own privacy statement. The site sets no cookies and has no analytics.</p>
 
-    <h2>Microsoft sign-in, after approval</h2>
-    <p>The launcher's own sign-in is locked until it is approved for the Minecraft API. Once it is unlocked:</p>
+    <h2>Microsoft sign-in</h2>
+    <p>Signing in to the launcher itself is optional. It has not been approved for the Minecraft API yet, so for now it stops partway: Microsoft and Xbox accept the sign-in, Minecraft does not, and the launcher keeps no sign-in data.</p>
+    <p>Once it is approved:</p>
     <ul>
-      <li>You will sign in on Microsoft's page in your web browser, so the launcher will never see your password.</li>
-      <li>It will use your sign-in only to get your Minecraft username, ID and proof that you own the game.</li>
-      <li>Sign-in tokens will be stored on your PC, encrypted with Windows' own data protection. They will be sent only to Microsoft, Xbox and Minecraft services, and to the game when it starts.</li>
-      <li>Signing out will delete them.</li>
+      <li>You sign in on Microsoft's page in your web browser. The launcher never sees your password.</li>
+      <li>It uses your sign-in to get your Minecraft username, ID, skins and capes, to check that you own the game, and to start it. It changes your skin or cape only when you ask it to.</li>
+      <li>Your username, ID and a sign-in token are stored on your PC, encrypted with Windows' own data protection. Tokens are sent only to Microsoft, Xbox and Minecraft services, and to the game when it starts.</li>
+      <li>Signing out deletes them from your PC. You can also remove Atlas Launcher from your Microsoft account's list of connected apps.</li>
     </ul>
-    <p>This policy will be updated before sign-in is unlocked.</p>
 
     <h2>Deleting your data</h2>
     <p>Delete the launcher's folder, then <code>%APPDATA%\Atlas Launcher</code>. That second folder holds your profiles, so <strong>copy out any worlds you want to keep first</strong>.</p>
